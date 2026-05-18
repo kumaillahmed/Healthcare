@@ -65,7 +65,7 @@ This makes it easier to compare models, tune parameters, and track validation pe
 | Regression     |           RMSE |
 | Classification | Macro F1-score |
 
-The public test set provides leaderboard feedback during the semester, while the private test set is used for final evaluation.
+The private test set is used for evaluation.
 
 ## Practitioner Notes
 
